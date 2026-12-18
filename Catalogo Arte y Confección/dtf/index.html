@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arte y Confección - Ejemplos en DTF</title>
+    <link rel="stylesheet" href="/dtf/style.css">
+</head>
+
+<header>
+    <div class="contenedor">
+        <div class="logo"><a class="log" href="/index.html">Arte <span>&amp;</span> Confección</a></div>
+        <nav>
+            <a href="../index.html#servicios">Servicios</a>
+            <a href="../index.html#como-pedir">Cómo pedir</a>
+            <a href="../index.html#contacto">Cotizar</a>
+        </nav>
+    </div>
+</header>
+
+<body>
+    <section class="dtf">
+        <div class="container">
+            <h2>Ejemplos de <span>DTF</span></h2>
+            <p class="sub">Personaliza tus uniformes con DTF de alta calidad</p>
+        
+            <div class="grid-dtf">
+                <div class="card-dtf">
+                    <img src="ejemplos-de-dtf/playera-dtf.jpeg" onclick="verGrande(this.src)" alt="Bordado de pecho">
+                    <h3>Polo con impresión en DTF de pecho</h3>
+                    <p class="precio">Q70 por prenda • De 6 prendas en adelante</p>
+                    <p>Dtf tamaño logo en pecho, el precio varia con el tamaño y el diseño</p>
+                    <a href="https://wa.me/50734131?text=Hola%2C%20quisiera%20cotizar%20el%20precio%20de%20este%20tamaño%20y%20estilo%20de%20dtf" class="btn-marca">Más información</a>
+                </div>
+                <div class="card-dtf">
+                <img src="ejemplos-de-dtf/sudadero-dtf.jpeg" onclick="verGrande(this.src)" alt="Bordado de pecho en letras">
+                    <h3>Sudadero con impresión en dtf</h3>
+                    <p class="precio">Q100 por prenda • De 6 prendas en adelante</p>
+                    <p>Dtf tamaño logo en pecho, el precio varia con el tamaño y el diseño</p>
+                    <a href="https://wa.me/50734131?text=Hola%2C%20quisiera%20cotizar%20el%20precio%20de%20este%20tamaño%20y%20estilo%20de%20dtf" class="btn-marca">Más información</a>
+                </div>
+                <div class="card-dtf">
+                <img src="ejemplos-de-dtf/gorra-dtf.jpeg" onclick="verGrande(this.src)" alt="Bordado de gorras">
+                    <h3>Gorras con impresión en dtf</h3>
+                    <p class="precio">Q40 por prenda • De 6 prendas en adelante</p>
+                    <p>Dtf en gorras con tamaño de 7cm aproximadamente</p>
+                    <a href="https://wa.me/50734131?text=Hola%2C%20quisiera%20cotizar%20el%20precio%20de%20este%20tamaño%20y%20estilo%20de%dtf" class="btn-marca">Más información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-links">
+        <a href="/index.html">Página principal</a>
+        <a href="https://wa.me/50734131?text=Buenas%20tardes%20%2C%20necesito%20informaci%C3%93n%20sobre%20un%20dtf." target="_blank">Más información</a>
+    </footer>
+
+<div id="visor" class="visor">
+    <span onclick="cerrarVisor()">X</span>
+    <img id="imgGrande" src="">
+</div>
+
+<script>
+    function verGrande(src) {
+            document.getElementById('imgGrande').src = src;
+            document.getElementById('visor').style.display = 'flex';
+        }
+
+    function cerrarVisor() {
+        document.getElementById('visor').style.display = 'none';
+    }
+
+</script>
+
+</body>
+</html>

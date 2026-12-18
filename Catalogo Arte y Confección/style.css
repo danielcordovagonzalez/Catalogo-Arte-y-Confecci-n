@@ -1,0 +1,213 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { font-size: 16px; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F2F2F2;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 80%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    color: #FFF;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1.5em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0,0.1);
+}
+
+
+header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { font-size: 1.3rem; font-weight: bold; letter-spacing: 1px; }
+.logo span { color: #5EBBD6;}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.hero {
+    background: #FFFFFF;
+    color: #111;
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.hero h1 span { color: #2A9AB5}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #111111;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+.botones {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 0.9rem 1.8rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.btn-amarillo { background: #5EBBD6; color: #111111;}
+.btn-borde { border: 2px solid #F2F2F2; color: #111111;}
+.iconos {
+    margin-top: 2.5rem;
+    font-size: 2.2rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    opacity: 0.9;
+}
+
+.iconos div { text-align: center; font-size: 0.85rem; color: #111111;}
+.iconos div b { display: block; font-size: 2rem;}
+
+.servicios { padding: 3.5rem 0; background: #fff;}
+.titulo-seccion { text-align: center; margin-bottom: 2rem;}
+.titulo-seccion p {color: #111111;}
+.grid-3 {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 240px;
+    background: #f8f8f8;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 1.8rem;
+    text-align: center;
+}
+
+.card .icono { font-size: 2.5rem; margin-bottom: 0.8rem;}
+.card h3 { font-size: 1.25rem; margin-bottom: 0.5rem;}
+.card p { color: #555; font-size: 0.95rem;}
+.card a { display: inline-block; margin-top: 1rem; color: #111; font-weight: bold;}
+
+.pasos { padding: 3.5rem 0;}
+.pasos-grid {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.paso {
+    flex: 1;
+    min-width: 240px;
+    background: #fff;
+    padding: 2rem 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06)
+}
+
+.numero {
+    width: 3rem; height: 3rem;
+    background: #111111; color: #5EBBD6;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; font-weight: bold;
+    margin: 0 auto 1rem auto;
+}
+
+.final { background: #5EBBD6; color: #fff; padding: 3.5rem 0; text-align: center;}
+.testimonios {
+    display: flex; gap: 1.2rem; flex-wrap: wrap; margin: 2rem 0;
+}
+
+.testi {
+    flex: 1; min-width: 260px;
+    background: #2A9AB5; padding: 1.5rem; border-radius: 12px;
+    font-style: italic; font-size: 0.95rem;
+}
+
+.texti b{
+    display: block;
+    margin-top: 0.8rem;
+    font-style: normal;
+    color: #111111;
+}
+
+.whatsapp-grande {
+    display: inline-block;
+    background: #25D366; color: #fff;
+    padding: 1rem 2rem; border-radius: 50px;
+    text-decoration: none; font-weight: bold; font-size: 1.1rem;
+    margin: 1rem 0;
+}
+
+.datos { color: #fff; font-size: 0.95rem; margin-top: 1rem; }
+
+.datos a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer {text-align: center; padding: 1.5rem 0; color: #777; font-size: 0.85rem;}
+
+@media (max-width: 600px) {
+    .contenedor { width: 90%;}
+    .hero h1 { font-size: 2rem;}
+    nav a { display: none;}
+    nav a:last-child { display: inline-block;}
+}
+
+a, a:link, a:visited, a:hover, a:active {
+    color: #111111;
+    text-decoration: none;
+}
+
+.whatsapp-grande,
+.whatsapp-grande:link,
+.whatsapp-grande:visited {
+    color: white;
+    background: #111111;
+    text-decoration: none;
+}
+
+.datos a,
+.datos a:link,
+.datos a:visited {
+    color: #111111;
+    text-decoration: none;
+}
+
+nav a, nav a:link, nav a:visited, nav a:hover, nav a:active {
+    color: white;
+    text-decoration: none;
+    }
